@@ -1,0 +1,57 @@
+/* Main Layout */
+.page-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%);
+  padding: 0 5%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Welcome Section */
+.welcome-section {
+  position: fixed;
+  left: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+  max-width: 600px;
+  z-index: 1;
+}
+
+/* Auth Container */
+.auth-container {
+  position: fixed;
+  right: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  max-width: 450px;
+  z-index: 2;
+}
+
+/* Update responsive styles */
+@media (max-width: 992px) {
+  .page-container {
+    flex-direction: column;
+    padding: 2rem 1rem;
+    overflow-y: auto;
+  }
+
+  .welcome-section,
+  .auth-container {
+    position: static;
+    transform: none;
+    margin: 2rem auto;
+  }
+
+  .welcome-section {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+
+  .auth-container {
+    width: 100%;
+  }
+}
